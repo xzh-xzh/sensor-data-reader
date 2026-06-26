@@ -1,0 +1,16 @@
+# Build artifacts
+build/
+dist/
+
+# User-generated data
+data/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE / Tool config
+.claude/
+.idea/
+.vscode/
